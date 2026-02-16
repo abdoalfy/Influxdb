@@ -1,0 +1,19 @@
+1-install influxDB->core 3 (it works with sql instead of flux)
+2-install new laravel project
+3-install grafana https://grafana.com/grafana/download?platform=windows
+4-open grafana -> http://localhost:3000/login
+5-create admin token 
+C:\influxdb3-core-3.8.0-windows_amd64>influxdb3.exe create token --admin
+
+←[4mNew token created successfully!←[0m
+
+←[1mToken:←[0m apiv3_Hu3DI53vbnQMmyD-md_9uSkwGMcg5vAMZeswvgKXFP0MjnxT7LCdSfrkOspyflIfpv5OYTSOMxdMxM219fVlKQ
+←[1mHTTP Requests Header:←[0m Authorization: Bearer apiv3_Hu3DI53vbnQMmyD-md_9uSkwGMcg5vAMZeswvgKXFP0MjnxT7LCdSfrkOspyflIfpv5OYTSOMxdMxM219fVlKQ
+
+←[1m←[31mIMPORTANT:←[39m←[0m Store this token securely, as it will not be shown again.
+
+
+
+6-create database 
+C:\influxdb3-core-3.8.0-windows_amd64>influxdb3.exe create database test --token apiv3_Hu3DI53vbnQMmyD-md_9uSkwGMcg5vAMZeswvgKXFP0MjnxT7LCdSfrkOspyflIfpv5OYTSOMxdMxM219fVlKQ
+Database "test" created successfully
